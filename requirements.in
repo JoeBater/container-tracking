@@ -1,0 +1,28 @@
+# 🌿 Core data processing
+numpy
+pandas
+scipy
+xarray
+
+# 🖼️ Image processing and geospatial
+opencv-python
+scikit-image
+rasterio
+shapely
+geopandas
+matplotlib
+seaborn
+
+# 🔐 API key management
+python-dotenv
+
+# 🤖 LLM integration
+openai
+
+# 🧪 Optional: ML and modeling
+scikit-learn
+lightgbm
+xgboost
+
+# 📦 Environment and packaging
+pip-tools
